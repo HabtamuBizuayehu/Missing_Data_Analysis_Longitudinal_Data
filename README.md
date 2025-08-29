@@ -36,12 +36,6 @@ simple comparators (mean imputation, **LOCF/NOCB**) and transparent reporting.
 
 ---
 
-
----
-
-
----
-
 ## 👤 Author
 
 **Habtamu Bizuayehu** · [Website](https://habtamubizuayehu.com/) · [ORCID](https://orcid.org/0000-0002-1360-4909)
