@@ -1,44 +1,60 @@
-# 🧩 Missing Data Analysis in Longitudinal Data (R)
+# 🧩 Missing Data Analysis in Longitudinal Data 
 
-[![R](https://img.shields.io/badge/Made%20with-R-276DC3.svg)](https://www.r-project.org/)
-[![Quarto](https://img.shields.io/badge/Docs-Quarto-4B8BBE.svg)](https://quarto.org/)
-[![MICE](https://img.shields.io/badge/Package-mice-6aa84f.svg)](https://cran.r-project.org/package=mice)
-
-Practical diagnostics and imputation strategies for **longitudinal health datasets**:
-identify **MCAR / MAR / MNAR**, run **multiple imputation (MICE)**, compare with
-simpler approaches (mean imputation, **LOCF/NOCB**), and report results
-transparently with reproducible R/Quarto code.
-
-**Author:** [Habtamu Bizuayehu](https://habtamubizuayehu.com/) ·
-[ORCID](https://orcid.org/0000-0002-1360-4909)
+Applied workflow for **missing data in longitudinal studies**:  
+mechanism identification (**MCAR/MAR/MNAR**), **multiple imputation** with `mi`, plus
+simple comparators (mean imputation, **LOCF/NOCB**) and transparent reporting.
 
 ---
 
 ## 🔗 Quick links
 
-- 📄 **Slides (PDF):**  
-  [`Missing Data management and Analysis.pdf`](Missing%20Data%20management%20and%20Analysis.pdf)
+- 🌐 **Website (project page):**  
+  https://habtamubizuayehu.com/Missing_Data_Analysis_Longitudinal_Data/
 
-- 🌐 **Web guide (GitHub Pages):**  
-  `https://HabtamuBizuayehu.github.io/Missing_Data_Analysis_Longitudinal_Data/`  
-  *(If not enabled yet, see “Publish as a website” below.)*
+- 📄 **Direct link:**  
+  https://github.com/HabtamuBizuayehu/Missing_Data_Analysis_Longitudinal_Data/blob/main/docs/index.html
 
-- **Quarto source:** [`index_Longitidinal_data.qmd`](index_Longitidinal_data.qmd)  
-- **Figure:** [`figure.png`](figure.png)
+- 🖥️ **GitHub Repository:**  
+  https://github.com/HabtamuBizuayehu/Missing_Data_Analysis_Longitudinal_Data
+
+---
+## 🧪 Methods covered (at a glance)
+- **Diagnostics:** missingness patterns (`misstable summarize/pattern`), exploration by time and covariates  
+- **Imputation:** chained equations via `mi impute chained`, sensible `m` and `burn-in/iter` choices  
+- **Panel heuristics:** mean imputation & **LOCF/NOCB** (for comparison only)  
+- **Analysis & pooling:** `mi estimate` and clear reporting of uncertainty/sensitivity
+
+## 📌 What’s inside
+
+- `Missing Data management and Analysis presentation' [![Open PDF](https://img.shields.io/badge/Open%20PDF-Missing%20Data%20management%20and%20Analysis-red)](Missing%20Data%20management%20and%20Analysis.pdf)  
+- `Detailed Presentation of missing data management  
+- `index_Longitidinal_data.qmd` – notes/source used to generate the guide  
+- `figure.png`, `missing data analysis.txt` – supporting materials
+
+> The **methods and examples are implemented in STATA** (e.g., `misstable`, `mi set/register/impute/estimate`).  
+> The guide shows command blocks you can reuse/adapt in your own do-files.
 
 ---
 
-## 📌 Overview
-
-This project demonstrates a workflow for handling missing data in **longitudinal** analyses:
-
-- Diagnose missingness patterns and mechanisms (**MCAR/MAR/MNAR**)  
-- Choose a strategy aligned to the mechanism and analysis goal  
-- Implement **MICE** with sensible predictors/iterations  
-- Compare against naive approaches (mean, **LOCF/NOCB**) for **sensitivity**  
-- Report pooled estimates and diagnostics transparently
 
 ---
 
-## 📂 Repository structure
 
+---
+
+## 👤 Author
+
+**Habtamu Bizuayehu** · [Website](https://habtamubizuayehu.com/) · [ORCID](https://orcid.org/0000-0002-1360-4909)
+
+---
+
+## 🔖 Tags / Keywords
+
+#Stata #MissingData #Longitudinal #MCAR #MAR #MNAR #MultipleImputation #LOCF #NOCB  
+#Epidemiology #PublicHealth #ReproducibleResearch
+
+---
+
+## 📜 License
+
+MIT — see `LICENSE`.
