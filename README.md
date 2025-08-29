@@ -29,7 +29,7 @@ simple comparators (mean imputation, **LOCF/NOCB**) and transparent reporting.
 - `Missing Data management and Analysis presentation' [![Open PDF](https://img.shields.io/badge/Open%20PDF-Missing%20Data%20management%20and%20Analysis-red)](Missing%20Data%20management%20and%20Analysis.pdf)  
 - `Detailed Presentation of missing data management  
 - `index_Longitidinal_data.qmd` – notes/source used to generate the guide  
-- `figure.png`, `missing data analysis.txt` – supporting materials
+- `Codes for missing data analysis` – supporting materials
 
 > The **methods and examples are implemented in STATA** (e.g., `misstable`, `mi set/register/impute/estimate`).  
 > The guide shows command blocks you can reuse/adapt in your own do-files.
